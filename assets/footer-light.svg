@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 64" width="860" height="64" role="img" aria-label="Carpe diem — Daiva Paundra Gevano">
+  <defs>
+    <linearGradient id="footerLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0891b2" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#0891b2" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="14" width="800" height="1.5" rx="0.75" fill="url(#footerLineLight)"/>
+  <text x="430" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#71717a">
+    <tspan fill="#0891b2">Carpe diem!</tspan>  ·  <tspan fill="#3f3f46">Daiva Paundra Gevano</tspan>  ·  Purwokerto, Indonesia
+  </text>
+</svg>
